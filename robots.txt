@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://greatetonyjay-spec.github.io/songdo-optical-info/sitemap.xml
